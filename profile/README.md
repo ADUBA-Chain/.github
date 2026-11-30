@@ -244,8 +244,8 @@ Explore the current ADUBA development repositories:
 
 | Repository | Description |
 |---|---|
-| [ADUBA-CHAIN](https://github.com/exploreidr-id/ADUBA-CHAIN) | Core blockchain project |
-| [ADUBA-NODE](https://github.com/exploreidr-id/ADUBA-NODE) | Node implementation and experimental development |
+| [ADUBA-CHAIN](https://github.com/exploreidr-id/ADUBA-CHAIN) | Core blockchain project and architecture development |
+| [ADUBA-NODE](https://github.com/exploreidr-id/ADUBA-NODE) | Experimental node prototype and testnet development |
 | [ADUBA-WEB](https://github.com/exploreidr-id/ADUBA-WEB) | Web infrastructure and frontend |
 | [ADUBA-Preview](https://github.com/exploreidr-id/ADUBA-Preview) | Project preview and information |
 
