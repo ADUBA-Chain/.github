@@ -50,7 +50,7 @@ development areas.
 
 | Component | Description | Status |
 |---|---|---|
-| ADUBA Chain | Independent Layer-1 blockchain architecture | In development |
+| ADUBA Chain | Independent Layer-1 blockchain architecture | Architecture and specification in development |
 | ACP | ADUBA Consensus Protocol | Design and research |
 | AVM | ADUBA Virtual Machine | Proposed |
 | Native Address | Independent native account identity | Specification stage |
